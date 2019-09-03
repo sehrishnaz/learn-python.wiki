@@ -1,0 +1,1 @@
+Everything in Python 3 is an object: [variables](https://goo.gl/3hzWx6), [functions](https://goo.gl/ngPqsq), even code; all of these things are actually objects. In Python every object has an ID, a type, and a value. Read more about **[Python Variables, Objects and Values](https://goo.gl/3hzWx6)**
