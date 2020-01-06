@@ -1,0 +1,1 @@
+To day you will learn How to convert datetime.date to datetime.datetime. Read more about **[How to convert datetime.date to datetime.datetime](http://learnopenerp.blogspot.com/2016/09/how-to-convert-datetimedate-to.html)**
