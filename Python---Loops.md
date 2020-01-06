@@ -1,0 +1,1 @@
+Repeating code over and over again known as a loop. And is also a fairly common scenario in programming. Python provide couple of ways to doing that. Read more about **[Python - Loops](http://learnopenerp.blogspot.com/2017/12/python-loops.html)**
