@@ -1,0 +1,1 @@
+Most applications weather they written in python or some other programming languages broke up in smaller block of codes known as functions. So in python there is no difference in functions. Read more about **[Don't Repeat your self - Python - Function](http://learnopenerp.blogspot.com/2017/12/python-function.html)**
