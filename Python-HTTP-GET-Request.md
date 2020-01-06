@@ -1,0 +1,1 @@
+In this tutorial I will show you how to get data from API using python HTTP GET request. And the API return response in XML. We will also read data from that XML response using python "ElementTree" library. Read more about **[Python HTTP GET Request](http://learnopenerp.blogspot.com/2019/02/python-http-get-request.html)**
